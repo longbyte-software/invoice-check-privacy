@@ -2,7 +2,7 @@
 
 **Publisher:** LongByte Software
 **Last updated:** 28 November 2026
-**Contact:** [YOUR EMAIL]
+**Contact:** longle.152.work@gmail.com
 
 ## Your files
 
@@ -48,4 +48,4 @@ If this policy changes, the new version will be posted at this address with a ne
 
 ## Contact
 
-Questions? Write to [YOUR EMAIL].
+Questions? Write to longle.152.work@gmail.com.
