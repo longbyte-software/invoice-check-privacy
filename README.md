@@ -1,5 +1,7 @@
 # Invoice Check – Privacy Policy
 
+**English** · [Deutsch](de.md) · [Español](es.md) · [Français](fr.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md) · [Português](pt.md) · [Tiếng Việt](vi.md) · [日本語](ja.md)
+
 **Publisher:** LongByte Software
 **Last updated:** 28 November 2026
 **Contact:** longle.152.work@gmail.com

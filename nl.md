@@ -1,0 +1,81 @@
+# Invoice Check – Privacybeleid
+
+[English](README.md) · [Deutsch](de.md) · [Español](es.md) · [Français](fr.md) · [Italiano](it.md) · **Nederlands** · [Polski](pl.md) · [Português](pt.md) · [Tiếng Việt](vi.md) · [日本語](ja.md)
+
+**Uitgever:** LongByte Software
+**Laatst bijgewerkt:** 28 november 2026
+**Contact:** longle.152.work@gmail.com
+
+## Uw bestanden
+
+Invoice Check leest uw facturen op uw eigen computer. Bestanden, bestandsnamen, mapnamen, namen van leveranciers, bedragen, bankgegevens en btw-nummers worden nooit ergens naartoe verzonden.
+
+Sommige gegevens worden op uw computer opgeslagen, in de eigen map van de app (`%APPDATA%\com.invoicecheck.app`):
+
+- bankgegevens die u per leverancier als vertrouwd hebt aangemerkt;
+- factuurnummers en totaalbedragen die u hebt gecontroleerd, om dubbele facturen te vinden;
+- hoeveel bestanden u deze maand hebt gecontroleerd (Gratis abonnement);
+- uw instellingen;
+- kopieën van factuurbijlagen uit e-mails die u hebt gecontroleerd, zodat ze kunnen worden weergegeven. Ze worden verwijderd zodra de app de volgende keer start.
+
+Als u de app verwijdert, wordt deze map ook verwijderd.
+
+## Optionele online btw-controle (standaard uitgeschakeld)
+
+Als u in Instellingen de optie "Btw-nummers in de EU online controleren (VIES)" ("Check EU VAT numbers online (VIES)") inschakelt, stuurt de app de btw-nummers die op een factuur staan naar de VIES-dienst van de Europese Commissie, om na te gaan of ze zijn geregistreerd. Er wordt niets anders verzonden: geen bestand, geen bedrag, geen bankgegevens. Zie de [VIES-privacyverklaring](https://ec.europa.eu/taxation_customs/vies/).
+
+## Optionele online ABN-controle (standaard uitgeschakeld)
+
+Als u in Instellingen de optie "Australische ABN's online controleren (ABN Lookup)" ("Check Australian ABNs online (ABN Lookup)") inschakelt, stuurt de app de Australische bedrijfsnummers (ABN's) die op een factuur staan naar de dienst ABN Lookup van het Australian Business Register, om na te gaan of ze actief zijn en bij wie ze horen. Er wordt niets anders verzonden. Zie de [privacyinformatie van ABN Lookup](https://abr.business.gov.au/).
+
+## Uiterlijk van facturen
+
+Om te waarschuwen wanneer een factuur er anders uitziet dan eerdere facturen van een leverancier, slaat de app per leverancier de naam op van het programma waarmee elke factuur is gemaakt, de namen van de lettertypen en het papierformaat. Dit blijft in de map van de app (of in uw gedeelde map), net als de overige leveranciersgegevens.
+
+## Opdrachtregel (Pro)
+
+De opdrachtregel werkt zoals de app: hij leest bestanden op uw computer en toont of bewaart het resultaat op uw computer. Er wordt niets verzonden.
+
+## Gedeelde map (optioneel)
+
+Als u in Instellingen een gedeelde map kiest, worden vertrouwde bankgegevens, de factuurgeschiedenis en notities over terugbelafspraken in die map opgeslagen in plaats van alleen op deze computer. Iedereen die die map kan openen, kan ze lezen. De app uploadt de map nergens naartoe; uw synchronisatiedienst (bijvoorbeeld OneDrive) doet dat wel, onder zijn eigen voorwaarden.
+
+## Anonieme gebruiksgegevens (optioneel, standaard uitgeschakeld)
+
+De app vraagt toestemming voordat er iets wordt verzonden. Als u akkoord gaat, verzendt de app anonieme gebeurtenissen, zoals "een controle is voltooid", "een controle is mislukt", "het voorbeeld kon niet worden geopend" of "de app is vastgelopen in bestand X, regel Y". Ze helpen ons problemen te vinden en op te lossen.
+
+Elke gebeurtenis kan het volgende bevatten: de naam van de gebeurtenis, de appversie, de taalinstelling van Windows, een willekeurig sessienummer dat verandert telkens wanneer de app start, en korte codes zoals de kleur van het resultaat, het bestandstype (bijvoorbeeld `pdf`) of een foutcode.
+
+Gebeurtenissen bevatten nooit de inhoud van bestanden, bestandsnamen, paden, namen, bedragen, bank- of belastingnummers. De app verwijdert elke waarde die niet op een korte code lijkt voordat er iets wordt verzonden.
+
+Gebeurtenissen worden verzonden naar Aptabase ([aptabase.com](https://aptabase.com)), gehost in de EU of de VS. Aptabase gebruikt geen cookies of apparaat-id's.
+
+U kunt dit op elk moment uitschakelen met de schakelaar "Anonieme gebruiksgegevens verzenden" ("Send anonymous usage data") linksonder in de app.
+
+## Updates
+
+Updates komen van de Microsoft Store. De app kan de Store vragen of er een update beschikbaar is. Daarvoor geldt de eigen privacyverklaring van Microsoft.
+
+## Aankopen
+
+Aankopen verlopen via de Microsoft Store. Wij zien uw betaalgegevens niet.
+
+## Feedback
+
+De knop "Feedback" ("Feedback") opent uw eigen e-mailapp, met uw bericht, uw sterrenscore, de appversie en de taal van de app al ingevuld. Er wordt niets verzonden totdat u in uw e-mailapp op Verzenden drukt. Er wordt geen factuur of bestand bijgevoegd. Wij gebruiken uw e-mailadres alleen om u te antwoorden en om de app te verbeteren.
+
+Als anonieme gebruiksgegevens zijn ingeschakeld, registreert de app ook dat er feedback is gegeven, uitsluitend met de sterrenscore en het onderwerp (bijvoorbeeld "idee"), nooit uw bericht.
+
+Beoordelingen en recensies verlopen via de Microsoft Store, onder de voorwaarden van Microsoft.
+
+## Kinderen
+
+Invoice Check is niet bedoeld voor kinderen. Wij verzamelen niet bewust gegevens van kinderen.
+
+## Wijzigingen
+
+Als dit beleid wordt gewijzigd, wordt de nieuwe versie op dit adres geplaatst met een nieuwe datum.
+
+## Contact
+
+Vragen? Schrijf naar longle.152.work@gmail.com.
