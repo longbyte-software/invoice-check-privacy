@@ -1,14 +1,16 @@
-# Invoice Check – Privacybeleid
+# PageSafe PDF – Privacybeleid
+
+PageSafe PDF ("PageSafe" in de app) heette tot en met versie 1.0.1 Invoice Check. Het is dezelfde app.
 
 [English](README.md) · [Deutsch](de.md) · [Español](es.md) · [Français](fr.md) · [Italiano](it.md) · **Nederlands** · [Polski](pl.md) · [Português](pt.md) · [Tiếng Việt](vi.md) · [日本語](ja.md)
 
 **Uitgever:** LongByte Software
-**Laatst bijgewerkt:** 28 november 2026
+**Laatst bijgewerkt:** 23 december 2026
 **Contact:** longle.152.work@gmail.com
 
 ## Uw bestanden
 
-Invoice Check leest uw facturen op uw eigen computer. Bestanden, bestandsnamen, mapnamen, namen van leveranciers, bedragen, bankgegevens en btw-nummers worden nooit ergens naartoe verzonden.
+PageSafe opent en wijzigt uw pdf's, afbeeldingen en facturen op uw eigen computer. Bestanden, paginatekst, wachtwoorden, bestandsnamen, mapnamen, namen van leveranciers, bedragen, bankgegevens en btw-nummers worden nooit ergens naartoe verzonden.
 
 Sommige gegevens worden op uw computer opgeslagen, in de eigen map van de app (`%APPDATA%\com.invoicecheck.app`):
 
@@ -16,6 +18,8 @@ Sommige gegevens worden op uw computer opgeslagen, in de eigen map van de app (`
 - factuurnummers en totaalbedragen die u hebt gecontroleerd, om dubbele facturen te vinden;
 - hoeveel bestanden u deze maand hebt gecontroleerd (Gratis abonnement);
 - uw instellingen;
+- de paden van de laatst geopende bestanden (getoond als recente bestanden; u kunt de lijst wissen);
+- handtekeningen die u hebt gemaakt (als afbeelding, zodat u ze opnieuw kunt gebruiken; u kunt ze elk in de app verwijderen);
 - kopieën van factuurbijlagen uit e-mails die u hebt gecontroleerd, zodat ze kunnen worden weergegeven. Ze worden verwijderd zodra de app de volgende keer start.
 
 Als u de app verwijdert, wordt deze map ook verwijderd.
@@ -42,7 +46,7 @@ Als u in Instellingen een gedeelde map kiest, worden vertrouwde bankgegevens, de
 
 ## Anonieme gebruiksgegevens (optioneel, standaard uitgeschakeld)
 
-De app vraagt toestemming voordat er iets wordt verzonden. Als u akkoord gaat, verzendt de app anonieme gebeurtenissen, zoals "een controle is voltooid", "een controle is mislukt", "het voorbeeld kon niet worden geopend" of "de app is vastgelopen in bestand X, regel Y". Ze helpen ons problemen te vinden en op te lossen.
+De app vraagt toestemming voordat er iets wordt verzonden. Als u akkoord gaat, verzendt de app anonieme gebeurtenissen, zoals "een controle is voltooid", "een controle is mislukt", "het voorbeeld kon niet worden geopend", "een pdf is geopend" (met het aantal pagina's), "een hulpmiddel is gebruikt" (met de naam van het hulpmiddel) of "de app is vastgelopen in bestand X, regel Y". Ze helpen ons problemen te vinden en op te lossen.
 
 Elke gebeurtenis kan het volgende bevatten: de naam van de gebeurtenis, de appversie, de taalinstelling van Windows, een willekeurig sessienummer dat verandert telkens wanneer de app start, en korte codes zoals de kleur van het resultaat, het bestandstype (bijvoorbeeld `pdf`) of een foutcode.
 
@@ -70,7 +74,7 @@ Beoordelingen en recensies verlopen via de Microsoft Store, onder de voorwaarden
 
 ## Kinderen
 
-Invoice Check is niet bedoeld voor kinderen. Wij verzamelen niet bewust gegevens van kinderen.
+PageSafe is niet bedoeld voor kinderen. Wij verzamelen niet bewust gegevens van kinderen.
 
 ## Wijzigingen
 

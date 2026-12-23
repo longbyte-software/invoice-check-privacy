@@ -1,14 +1,16 @@
-# Invoice Check - Politique de confidentialité
+# PageSafe PDF - Politique de confidentialité
+
+PageSafe PDF (« PageSafe » dans l'application) s'appelait Invoice Check jusqu'à la version 1.0.1. C'est la même application.
 
 [English](README.md) · [Deutsch](de.md) · [Español](es.md) · **Français** · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md) · [Português](pt.md) · [Tiếng Việt](vi.md) · [日本語](ja.md)
 
 **Éditeur :** LongByte Software
-**Dernière mise à jour :** 28 novembre 2026
+**Dernière mise à jour :** 23 décembre 2026
 **Contact :** longle.152.work@gmail.com
 
 ## Vos fichiers
 
-Invoice Check lit vos factures sur votre ordinateur. Les fichiers, les noms de fichiers, les noms de dossiers, les noms de fournisseurs, les montants, les coordonnées bancaires et les numéros de TVA ne sont jamais envoyés nulle part.
+PageSafe ouvre et modifie vos PDF, images et factures sur votre ordinateur. Les fichiers, le texte des pages, les mots de passe, les noms de fichiers, les noms de dossiers, les noms de fournisseurs, les montants, les coordonnées bancaires et les numéros de TVA ne sont jamais envoyés nulle part.
 
 Certaines données sont enregistrées sur votre ordinateur, dans le dossier propre à l'application (`%APPDATA%\com.invoicecheck.app`) :
 
@@ -16,6 +18,8 @@ Certaines données sont enregistrées sur votre ordinateur, dans le dossier prop
 - les numéros et les totaux des factures que vous avez vérifiées, afin de repérer les doublons ;
 - le nombre de fichiers que vous avez vérifiés ce mois-ci (formule Gratuite) ;
 - vos paramètres ;
+- les chemins des derniers fichiers ouverts (affichés comme fichiers récents ; vous pouvez vider la liste) ;
+- les signatures que vous avez créées (sous forme d'images, pour pouvoir les réutiliser ; vous pouvez supprimer chacune d'elles dans l'application) ;
 - des copies des pièces jointes de factures issues des e-mails que vous avez vérifiés, afin de pouvoir les afficher. Elles sont supprimées au prochain démarrage de l'application.
 
 La désinstallation de l'application supprime ce dossier.
@@ -42,7 +46,7 @@ Si vous choisissez un dossier partagé dans les Paramètres, les coordonnées ba
 
 ## Données d'utilisation anonymes (facultatives, désactivées par défaut)
 
-L'application vous demande votre accord avant d'envoyer quoi que ce soit. Si vous acceptez, elle envoie des événements anonymes tels que « une vérification est terminée », « une vérification a échoué », « l'aperçu n'a pas pu s'ouvrir » ou « l'application a planté dans le fichier X, ligne Y ». Ils nous aident à trouver et à corriger les problèmes.
+L'application vous demande votre accord avant d'envoyer quoi que ce soit. Si vous acceptez, elle envoie des événements anonymes tels que « une vérification est terminée », « une vérification a échoué », « l'aperçu n'a pas pu s'ouvrir », « un PDF a été ouvert » (avec le nombre de pages), « un outil a été utilisé » (avec le nom de l'outil) ou « l'application a planté dans le fichier X, ligne Y ». Ils nous aident à trouver et à corriger les problèmes.
 
 Chaque événement peut contenir : le nom de l'événement, la version de l'application, le paramètre de langue de Windows, un numéro de session aléatoire qui change à chaque démarrage de l'application, et de courts codes tels que la couleur du résultat, le type de fichier (par exemple `pdf`) ou un code d'erreur.
 
@@ -70,7 +74,7 @@ Les évaluations et les avis passent par le Microsoft Store, selon les condition
 
 ## Enfants
 
-Invoice Check n'est pas conçu pour les enfants. Nous ne collectons pas sciemment de données concernant des enfants.
+PageSafe n'est pas conçu pour les enfants. Nous ne collectons pas sciemment de données concernant des enfants.
 
 ## Modifications
 

@@ -1,14 +1,16 @@
-# Invoice Check - Chính sách quyền riêng tư
+# PageSafe PDF - Chính sách quyền riêng tư
+
+PageSafe PDF (trong ứng dụng gọi là "PageSafe") có tên là Invoice Check cho đến phiên bản 1.0.1. Đây vẫn là cùng một ứng dụng.
 
 [English](README.md) · [Deutsch](de.md) · [Español](es.md) · [Français](fr.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md) · [Português](pt.md) · **Tiếng Việt** · [日本語](ja.md)
 
 **Nhà phát hành:** LongByte Software
-**Cập nhật lần cuối:** 28 tháng 11 năm 2026
+**Cập nhật lần cuối:** 23 tháng 12 năm 2026
 **Liên hệ:** longle.152.work@gmail.com
 
 ## Tệp của bạn
 
-Invoice Check đọc hóa đơn của bạn ngay trên máy tính của bạn. Tệp, tên tệp, tên thư mục, tên nhà cung cấp, số tiền, thông tin ngân hàng và mã số VAT không bao giờ được gửi đi đâu cả.
+PageSafe mở và chỉnh sửa PDF, ảnh và hóa đơn ngay trên máy tính của bạn. Tệp, nội dung trang, mật khẩu, tên tệp, tên thư mục, tên nhà cung cấp, số tiền, thông tin ngân hàng và mã số VAT không bao giờ được gửi đi đâu cả.
 
 Một số dữ liệu được lưu trên máy tính của bạn, trong thư mục riêng của ứng dụng (`%APPDATA%\com.invoicecheck.app`):
 
@@ -16,6 +18,8 @@ Một số dữ liệu được lưu trên máy tính của bạn, trong thư m�
 - số hóa đơn và tổng tiền mà bạn đã kiểm tra, để phát hiện hóa đơn trùng lặp;
 - số tệp bạn đã kiểm tra trong tháng này (gói Free);
 - các cài đặt của bạn;
+- đường dẫn của các tệp bạn mở gần đây (hiện trong danh sách gần đây; bạn có thể xóa danh sách này);
+- các chữ ký bạn đã tạo (lưu dạng ảnh để dùng lại; bạn có thể xóa từng chữ ký trong ứng dụng);
 - bản sao các tệp hóa đơn đính kèm từ e-mail mà bạn đã kiểm tra, để có thể hiển thị chúng. Các bản sao này sẽ bị xóa vào lần khởi động ứng dụng tiếp theo.
 
 Gỡ cài đặt ứng dụng sẽ xóa thư mục này.
@@ -42,7 +46,7 @@ Nếu bạn chọn một thư mục dùng chung trong phần Cài đặt, thông
 
 ## Dữ liệu sử dụng ẩn danh (tùy chọn, mặc định tắt)
 
-Ứng dụng sẽ hỏi trước khi gửi bất cứ điều gì. Nếu bạn đồng ý, ứng dụng sẽ gửi các sự kiện ẩn danh, chẳng hạn như "một lần kiểm tra đã hoàn tất", "một lần kiểm tra đã thất bại", "không thể mở bản xem trước" hoặc "ứng dụng bị lỗi ở tệp X, dòng Y". Những sự kiện này giúp chúng tôi tìm và sửa lỗi.
+Ứng dụng sẽ hỏi trước khi gửi bất cứ điều gì. Nếu bạn đồng ý, ứng dụng sẽ gửi các sự kiện ẩn danh, chẳng hạn như "một lần kiểm tra đã hoàn tất", "một lần kiểm tra đã thất bại", "không thể mở bản xem trước", "một PDF đã được mở" (kèm số trang), "một công cụ đã được dùng" (kèm tên công cụ) hoặc "ứng dụng bị lỗi ở tệp X, dòng Y". Những sự kiện này giúp chúng tôi tìm và sửa lỗi.
 
 Mỗi sự kiện có thể gồm: tên sự kiện, phiên bản ứng dụng, cài đặt ngôn ngữ của Windows, một số phiên ngẫu nhiên thay đổi mỗi lần ứng dụng khởi động, và các mã ngắn như màu kết quả, loại tệp (ví dụ `pdf`) hoặc mã lỗi.
 
@@ -70,7 +74,7 @@ Xếp hạng và đánh giá được thực hiện qua Microsoft Store, theo đ
 
 ## Trẻ em
 
-Invoice Check không được tạo ra dành cho trẻ em. Chúng tôi không cố ý thu thập dữ liệu từ trẻ em.
+PageSafe không được tạo ra dành cho trẻ em. Chúng tôi không cố ý thu thập dữ liệu từ trẻ em.
 
 ## Thay đổi
 

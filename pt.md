@@ -1,14 +1,16 @@
-# Invoice Check - Política de Privacidade
+# PageSafe PDF - Política de Privacidade
+
+O PageSafe PDF ("PageSafe" na aplicação) chamava-se Invoice Check até à versão 1.0.1. É a mesma aplicação.
 
 [English](README.md) · [Deutsch](de.md) · [Español](es.md) · [Français](fr.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md) · **Português** · [Tiếng Việt](vi.md) · [日本語](ja.md)
 
 **Editor:** LongByte Software
-**Última atualização:** 28 de novembro de 2026
+**Última atualização:** 23 de dezembro de 2026
 **Contacto:** longle.152.work@gmail.com
 
 ## Os seus ficheiros
 
-O Invoice Check lê as suas faturas no seu computador. Os ficheiros, os nomes dos ficheiros, os nomes das pastas, os nomes dos fornecedores, os montantes, os dados bancários e os números de IVA nunca são enviados para lado nenhum.
+O PageSafe abre e altera os seus PDFs, imagens e faturas no seu computador. Os ficheiros, o texto das páginas, as palavras-passe, os nomes dos ficheiros, os nomes das pastas, os nomes dos fornecedores, os montantes, os dados bancários e os números de IVA nunca são enviados para lado nenhum.
 
 Alguns dados são guardados no seu computador, na pasta própria da aplicação (`%APPDATA%\com.invoicecheck.app`):
 
@@ -16,6 +18,8 @@ Alguns dados são guardados no seu computador, na pasta própria da aplicação 
 - os números e os totais das faturas que verificou, para detetar duplicados;
 - quantos ficheiros verificou este mês (plano Gratuito);
 - as suas definições;
+- os caminhos dos últimos ficheiros abertos (mostrados como ficheiros recentes; pode limpar a lista);
+- as assinaturas que criou (como imagens, para as poder usar de novo; pode remover cada uma na aplicação);
 - cópias dos anexos de faturas de e-mails que verificou, para que possam ser apresentados. São eliminadas na próxima vez que a aplicação for iniciada.
 
 Ao desinstalar a aplicação, esta pasta é removida.
@@ -42,7 +46,7 @@ Se escolher uma pasta partilhada nas Definições, os dados bancários de confia
 
 ## Dados de utilização anónimos (opcional, desativado por predefinição)
 
-A aplicação pede-lhe autorização antes de enviar seja o que for. Se concordar, envia eventos anónimos, como "uma verificação terminou", "uma verificação falhou", "não foi possível abrir a pré-visualização" ou "a aplicação falhou no ficheiro X, linha Y". Estes eventos ajudam-nos a encontrar e a corrigir problemas.
+A aplicação pede-lhe autorização antes de enviar seja o que for. Se concordar, envia eventos anónimos, como "uma verificação terminou", "uma verificação falhou", "não foi possível abrir a pré-visualização", "um PDF foi aberto" (com o número de páginas), "uma ferramenta foi usada" (com o nome da ferramenta) ou "a aplicação falhou no ficheiro X, linha Y". Estes eventos ajudam-nos a encontrar e a corrigir problemas.
 
 Cada evento pode incluir: o nome do evento, a versão da aplicação, a definição de idioma do Windows, um número de sessão aleatório que muda de cada vez que a aplicação é iniciada, e códigos curtos, como a cor do resultado, o tipo de ficheiro (por exemplo, `pdf`) ou um código de erro.
 
@@ -70,7 +74,7 @@ As classificações e as avaliações são feitas através da Microsoft Store, a
 
 ## Crianças
 
-O Invoice Check não foi concebido para crianças. Não recolhemos conscientemente dados de crianças.
+O PageSafe não foi concebido para crianças. Não recolhemos conscientemente dados de crianças.
 
 ## Alterações
 

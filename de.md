@@ -1,14 +1,16 @@
-# Invoice Check - Datenschutzerklärung
+# PageSafe PDF - Datenschutzerklärung
+
+PageSafe PDF (in der App „PageSafe“) hieß bis Version 1.0.1 Invoice Check. Es ist dieselbe App.
 
 [English](README.md) · **Deutsch** · [Español](es.md) · [Français](fr.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md) · [Português](pt.md) · [Tiếng Việt](vi.md) · [日本語](ja.md)
 
 **Herausgeber:** LongByte Software
-**Zuletzt aktualisiert:** 28. November 2026
+**Zuletzt aktualisiert:** 23. Dezember 2026
 **Kontakt:** longle.152.work@gmail.com
 
 ## Ihre Dateien
 
-Invoice Check liest Ihre Rechnungen auf Ihrem Computer. Dateien, Dateinamen, Ordnernamen, Lieferantennamen, Beträge, Bankverbindungen und Umsatzsteuer-Identifikationsnummern werden niemals irgendwohin gesendet.
+PageSafe öffnet und ändert Ihre PDFs, Bilder und Rechnungen auf Ihrem Computer. Dateien, Seitentexte, Passwörter, Dateinamen, Ordnernamen, Lieferantennamen, Beträge, Bankverbindungen und Umsatzsteuer-Identifikationsnummern werden niemals irgendwohin gesendet.
 
 Einige Daten werden auf Ihrem Computer im eigenen Ordner der App gespeichert (`%APPDATA%\com.invoicecheck.app`):
 
@@ -16,6 +18,8 @@ Einige Daten werden auf Ihrem Computer im eigenen Ordner der App gespeichert (`%
 - Rechnungsnummern und Summen der von Ihnen geprüften Rechnungen, um Duplikate zu finden;
 - wie viele Dateien Sie in diesem Monat geprüft haben (Free-Tarif);
 - Ihre Einstellungen;
+- die Pfade der zuletzt geöffneten Dateien (als Liste der letzten Dateien angezeigt; Sie können die Liste leeren);
+- Unterschriften, die Sie erstellt haben (als Bilder, damit Sie sie wieder verwenden können; Sie können jede in der App entfernen);
 - Kopien von Rechnungsanhängen aus von Ihnen geprüften E-Mails, damit sie angezeigt werden können. Sie werden beim nächsten Start der App gelöscht.
 
 Wenn Sie die App deinstallieren, wird dieser Ordner entfernt.
@@ -42,7 +46,7 @@ Wenn Sie in den Einstellungen einen freigegebenen Ordner auswählen, werden vert
 
 ## Anonyme Nutzungsdaten (optional, standardmäßig aus)
 
-Die App fragt nach, bevor sie etwas sendet. Wenn Sie zustimmen, sendet sie anonyme Ereignisse wie „eine Prüfung wurde abgeschlossen“, „eine Prüfung ist fehlgeschlagen“, „die Vorschau konnte nicht geöffnet werden“ oder „die App ist in Datei X, Zeile Y abgestürzt“. Sie helfen uns, Probleme zu finden und zu beheben.
+Die App fragt nach, bevor sie etwas sendet. Wenn Sie zustimmen, sendet sie anonyme Ereignisse wie „eine Prüfung wurde abgeschlossen“, „eine Prüfung ist fehlgeschlagen“, „die Vorschau konnte nicht geöffnet werden“, „ein PDF wurde geöffnet“ (mit der Seitenzahl), „ein Werkzeug wurde benutzt“ (mit dem Namen des Werkzeugs) oder „die App ist in Datei X, Zeile Y abgestürzt“. Sie helfen uns, Probleme zu finden und zu beheben.
 
 Jedes Ereignis kann Folgendes enthalten: den Ereignisnamen, die App-Version, die Windows-Spracheinstellung, eine zufällige Sitzungsnummer, die sich bei jedem Start der App ändert, sowie kurze Codes wie die Ergebnisfarbe, den Dateityp (zum Beispiel `pdf`) oder einen Fehlercode.
 
@@ -70,7 +74,7 @@ Bewertungen und Rezensionen laufen über den Microsoft Store, gemäß den Beding
 
 ## Kinder
 
-Invoice Check ist nicht für Kinder gedacht. Wir erheben wissentlich keine Daten von Kindern.
+PageSafe ist nicht für Kinder gedacht. Wir erheben wissentlich keine Daten von Kindern.
 
 ## Änderungen
 

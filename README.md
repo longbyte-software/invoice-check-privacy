@@ -1,14 +1,16 @@
-# Invoice Check – Privacy Policy
+# PageSafe PDF – Privacy Policy
+
+PageSafe PDF ("PageSafe" inside the app) was called Invoice Check up to version 1.0.1. It is the same app.
 
 **English** · [Deutsch](de.md) · [Español](es.md) · [Français](fr.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md) · [Português](pt.md) · [Tiếng Việt](vi.md) · [日本語](ja.md)
 
 **Publisher:** LongByte Software
-**Last updated:** 28 November 2026
+**Last updated:** 23 December 2026
 **Contact:** longle.152.work@gmail.com
 
 ## Your files
 
-Invoice Check reads your invoices on your computer. Files, file names, folder names, supplier names, amounts, bank details and VAT numbers are never sent anywhere.
+PageSafe opens and changes your PDFs, pictures and invoices on your computer. Files, page text, passwords, file names, folder names, supplier names, amounts, bank details and VAT numbers are never sent anywhere.
 
 Some data is saved on your computer, in the app's own folder (`%APPDATA%\com.invoicecheck.app`):
 
@@ -16,6 +18,8 @@ Some data is saved on your computer, in the app's own folder (`%APPDATA%\com.inv
 - invoice numbers and totals you checked, to find duplicates;
 - how many files you checked this month (Free plan);
 - your settings;
+- the paths of the files you opened last (shown as "Recent"; you can clear the list);
+- signatures you made (as pictures, so you can use them again; you can remove each one in the app);
 - copies of invoice attachments from e-mails you checked, so they can be shown. They are deleted the next time the app starts.
 
 Uninstalling the app removes this folder.
@@ -42,7 +46,7 @@ If you choose a shared folder in Settings, trusted bank details, invoice history
 
 ## Anonymous usage data (optional, off by default)
 
-The app asks before it sends anything. If you agree, it sends anonymous events such as "a check finished", "a check failed", "the preview could not open" or "the app crashed in file X, line Y". They help us find problems and fix them.
+The app asks before it sends anything. If you agree, it sends anonymous events such as "a check finished", "a check failed", "the preview could not open", "a PDF was opened" (with the number of pages), "a tool was used" (with the name of the tool) or "the app crashed in file X, line Y". They help us find problems and fix them.
 
 Each event can include: the event name, the app version, the Windows language setting, a random session number that changes every time the app starts, and short codes such as the result colour, the file type (for example `pdf`) or an error code.
 
@@ -70,7 +74,7 @@ Ratings and reviews go through the Microsoft Store, under Microsoft's terms.
 
 ## Children
 
-Invoice Check is not made for children. We do not knowingly collect data from children.
+PageSafe is not made for children. We do not knowingly collect data from children.
 
 ## Changes
 

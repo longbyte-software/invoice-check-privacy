@@ -1,14 +1,16 @@
-# Invoice Check - Informativa sulla privacy
+# PageSafe PDF - Informativa sulla privacy
+
+PageSafe PDF ("PageSafe" nell'app) si chiamava Invoice Check fino alla versione 1.0.1. È la stessa app.
 
 [English](README.md) · [Deutsch](de.md) · [Español](es.md) · [Français](fr.md) · **Italiano** · [Nederlands](nl.md) · [Polski](pl.md) · [Português](pt.md) · [Tiếng Việt](vi.md) · [日本語](ja.md)
 
 **Editore:** LongByte Software
-**Ultimo aggiornamento:** 28 novembre 2026
+**Ultimo aggiornamento:** 23 dicembre 2026
 **Contatto:** longle.152.work@gmail.com
 
 ## I Suoi file
 
-Invoice Check legge le Sue fatture sul Suo computer. File, nomi di file, nomi di cartelle, nomi dei fornitori, importi, coordinate bancarie e partite IVA non vengono mai inviati altrove.
+PageSafe apre e modifica i Suoi PDF, immagini e fatture sul Suo computer. File, testo delle pagine, password, nomi di file, nomi di cartelle, nomi dei fornitori, importi, coordinate bancarie e partite IVA non vengono mai inviati altrove.
 
 Alcuni dati vengono salvati sul Suo computer, nella cartella propria dell'app (`%APPDATA%\com.invoicecheck.app`):
 
@@ -16,6 +18,8 @@ Alcuni dati vengono salvati sul Suo computer, nella cartella propria dell'app (`
 - i numeri e gli importi totali delle fatture controllate, per individuare i duplicati;
 - il numero di file controllati in questo mese (piano Free);
 - le Sue impostazioni;
+- i percorsi degli ultimi file aperti (mostrati come file recenti; può svuotare l'elenco);
+- le firme che ha creato (come immagini, per poterle riutilizzare; può rimuoverle una per una nell'app);
 - le copie degli allegati delle fatture ricevute via e-mail che ha controllato, in modo che possano essere mostrate. Vengono eliminate al successivo avvio dell'app.
 
 La disinstallazione dell'app rimuove questa cartella.
@@ -42,7 +46,7 @@ Se sceglie una cartella condivisa nelle Impostazioni, le coordinate bancarie att
 
 ## Dati di utilizzo anonimi (facoltativi, disattivati per impostazione predefinita)
 
-L'app chiede il consenso prima di inviare qualsiasi dato. Se acconsente, invia eventi anonimi come "un controllo è terminato", "un controllo non è riuscito", "non è stato possibile aprire l'anteprima" o "l'app si è chiusa in modo anomalo nel file X, riga Y". Ci aiutano a individuare e correggere i problemi.
+L'app chiede il consenso prima di inviare qualsiasi dato. Se acconsente, invia eventi anonimi come "un controllo è terminato", "un controllo non è riuscito", "non è stato possibile aprire l'anteprima", "un PDF è stato aperto" (con il numero di pagine), "uno strumento è stato usato" (con il nome dello strumento) o "l'app si è chiusa in modo anomalo nel file X, riga Y". Ci aiutano a individuare e correggere i problemi.
 
 Ogni evento può includere: il nome dell'evento, la versione dell'app, l'impostazione della lingua di Windows, un numero di sessione casuale che cambia a ogni avvio dell'app e brevi codici, come il colore del risultato, il tipo di file (ad esempio `pdf`) o un codice di errore.
 
@@ -70,7 +74,7 @@ Valutazioni e recensioni passano attraverso il Microsoft Store, secondo le condi
 
 ## Minori
 
-Invoice Check non è destinato ai minori. Non raccogliamo consapevolmente dati di minori.
+PageSafe non è destinato ai minori. Non raccogliamo consapevolmente dati di minori.
 
 ## Modifiche
 

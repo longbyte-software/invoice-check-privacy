@@ -1,14 +1,16 @@
-# Invoice Check - Polityka prywatności
+# PageSafe PDF - Polityka prywatności
+
+PageSafe PDF (w aplikacji „PageSafe”) do wersji 1.0.1 nosił nazwę Invoice Check. To ta sama aplikacja.
 
 [English](README.md) · [Deutsch](de.md) · [Español](es.md) · [Français](fr.md) · [Italiano](it.md) · [Nederlands](nl.md) · **Polski** · [Português](pt.md) · [Tiếng Việt](vi.md) · [日本語](ja.md)
 
 **Wydawca:** LongByte Software
-**Ostatnia aktualizacja:** 28 listopada 2026
+**Ostatnia aktualizacja:** 23 grudnia 2026
 **Kontakt:** longle.152.work@gmail.com
 
 ## Twoje pliki
 
-Invoice Check odczytuje Twoje faktury na Twoim komputerze. Pliki, nazwy plików, nazwy folderów, nazwy dostawców, kwoty, dane bankowe i numery VAT nigdy nie są nigdzie wysyłane.
+PageSafe otwiera i zmienia Twoje pliki PDF, obrazy i faktury na Twoim komputerze. Pliki, tekst stron, hasła, nazwy plików, nazwy folderów, nazwy dostawców, kwoty, dane bankowe i numery VAT nigdy nie są nigdzie wysyłane.
 
 Niektóre dane są zapisywane na Twoim komputerze, we własnym folderze aplikacji (`%APPDATA%\com.invoicecheck.app`):
 
@@ -16,6 +18,8 @@ Niektóre dane są zapisywane na Twoim komputerze, we własnym folderze aplikacj
 - numery i kwoty sprawdzonych faktur, służące do wykrywania duplikatów;
 - liczba plików sprawdzonych w tym miesiącu (plan Free);
 - Twoje ustawienia;
+- ścieżki ostatnio otwartych plików (widoczne jako ostatnie pliki; listę można wyczyścić);
+- utworzone przez Ciebie podpisy (jako obrazy, aby można było użyć ich ponownie; każdy można usunąć w aplikacji);
 - kopie załączników faktur z sprawdzonych wiadomości e-mail, aby można je było wyświetlić. Są usuwane przy następnym uruchomieniu aplikacji.
 
 Odinstalowanie aplikacji usuwa ten folder.
@@ -42,7 +46,7 @@ Jeśli w Ustawieniach wybierzesz folder współdzielony, zaufane dane bankowe, h
 
 ## Anonimowe dane o użytkowaniu (opcjonalne, domyślnie wyłączone)
 
-Aplikacja pyta o zgodę, zanim cokolwiek wyśle. Jeśli wyrazisz zgodę, wysyła anonimowe zdarzenia, takie jak „sprawdzanie zakończone", „sprawdzanie nie powiodło się", „nie udało się otworzyć podglądu" lub „aplikacja uległa awarii w pliku X, wiersz Y". Pomagają nam one znajdować i naprawiać problemy.
+Aplikacja pyta o zgodę, zanim cokolwiek wyśle. Jeśli wyrazisz zgodę, wysyła anonimowe zdarzenia, takie jak „sprawdzanie zakończone", „sprawdzanie nie powiodło się", „nie udało się otworzyć podglądu", „otwarto plik PDF" (z liczbą stron), „użyto narzędzia" (z nazwą narzędzia) lub „aplikacja uległa awarii w pliku X, wiersz Y". Pomagają nam one znajdować i naprawiać problemy.
 
 Każde zdarzenie może zawierać: nazwę zdarzenia, wersję aplikacji, ustawienie języka Windows, losowy numer sesji zmieniający się przy każdym uruchomieniu aplikacji oraz krótkie kody, takie jak kolor wyniku, typ pliku (na przykład `pdf`) lub kod błędu.
 
@@ -70,7 +74,7 @@ Oceny i recenzje są przekazywane za pośrednictwem Microsoft Store, zgodnie z w
 
 ## Dzieci
 
-Invoice Check nie jest przeznaczony dla dzieci. Świadomie nie zbieramy danych od dzieci.
+PageSafe nie jest przeznaczony dla dzieci. Świadomie nie zbieramy danych od dzieci.
 
 ## Zmiany
 

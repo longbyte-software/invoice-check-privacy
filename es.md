@@ -1,14 +1,16 @@
-# Invoice Check - Política de privacidad
+# PageSafe PDF - Política de privacidad
+
+PageSafe PDF («PageSafe» dentro de la aplicación) se llamaba Invoice Check hasta la versión 1.0.1. Es la misma aplicación.
 
 [English](README.md) · [Deutsch](de.md) · **Español** · [Français](fr.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md) · [Português](pt.md) · [Tiếng Việt](vi.md) · [日本語](ja.md)
 
 **Editor:** LongByte Software
-**Última actualización:** 28 de noviembre de 2026
+**Última actualización:** 23 de diciembre de 2026
 **Contacto:** longle.152.work@gmail.com
 
 ## Sus archivos
 
-Invoice Check lee sus facturas en su ordenador. Los archivos, los nombres de archivo, los nombres de carpeta, los nombres de proveedores, los importes, los datos bancarios y los números de IVA nunca se envían a ningún sitio.
+PageSafe abre y modifica sus PDF, imágenes y facturas en su ordenador. Los archivos, el texto de las páginas, las contraseñas, los nombres de archivo, los nombres de carpeta, los nombres de proveedores, los importes, los datos bancarios y los números de IVA nunca se envían a ningún sitio.
 
 Algunos datos se guardan en su ordenador, en la carpeta propia de la aplicación (`%APPDATA%\com.invoicecheck.app`):
 
@@ -16,6 +18,8 @@ Algunos datos se guardan en su ordenador, en la carpeta propia de la aplicación
 - los números e importes totales de las facturas que comprobó, para detectar duplicados;
 - cuántos archivos ha comprobado este mes (plan Gratuito);
 - su configuración;
+- las rutas de los últimos archivos que abrió (se muestran como archivos recientes; puede borrar la lista);
+- las firmas que creó (como imágenes, para poder volver a usarlas; puede eliminar cada una en la aplicación);
 - copias de los archivos adjuntos de facturas de los correos electrónicos que comprobó, para poder mostrarlos. Se eliminan la próxima vez que se inicie la aplicación.
 
 Al desinstalar la aplicación se elimina esta carpeta.
@@ -42,7 +46,7 @@ Si elige una carpeta compartida en Configuración, los datos bancarios de confia
 
 ## Datos de uso anónimos (opcional, desactivado por defecto)
 
-La aplicación le pregunta antes de enviar nada. Si usted está de acuerdo, envía eventos anónimos como "una comprobación ha finalizado", "una comprobación ha fallado", "no se pudo abrir la vista previa" o "la aplicación se cerró inesperadamente en el archivo X, línea Y". Nos ayudan a encontrar y corregir problemas.
+La aplicación le pregunta antes de enviar nada. Si usted está de acuerdo, envía eventos anónimos como "una comprobación ha finalizado", "una comprobación ha fallado", "no se pudo abrir la vista previa", "se abrió un PDF" (con el número de páginas), "se usó una herramienta" (con el nombre de la herramienta) o "la aplicación se cerró inesperadamente en el archivo X, línea Y". Nos ayudan a encontrar y corregir problemas.
 
 Cada evento puede incluir: el nombre del evento, la versión de la aplicación, el idioma configurado en Windows, un número de sesión aleatorio que cambia cada vez que se inicia la aplicación, y códigos breves como el color del resultado, el tipo de archivo (por ejemplo, `pdf`) o un código de error.
 
@@ -70,7 +74,7 @@ Las valoraciones y reseñas se realizan a través de Microsoft Store, conforme a
 
 ## Menores
 
-Invoice Check no está pensado para menores. No recopilamos conscientemente datos de menores.
+PageSafe no está pensado para menores. No recopilamos conscientemente datos de menores.
 
 ## Cambios
 
