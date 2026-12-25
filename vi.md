@@ -5,7 +5,7 @@ PageSafe PDF (trong ứng dụng gọi là "PageSafe") có tên là Invoice Chec
 [English](README.md) · [Deutsch](de.md) · [Español](es.md) · [Français](fr.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md) · [Português](pt.md) · **Tiếng Việt** · [日本語](ja.md)
 
 **Nhà phát hành:** LongByte Software
-**Cập nhật lần cuối:** 23 tháng 12 năm 2026
+**Cập nhật lần cuối:** 25 tháng 12 năm 2026
 **Liên hệ:** longle.152.work@gmail.com
 
 ## Tệp của bạn
@@ -20,9 +20,17 @@ Một số dữ liệu được lưu trên máy tính của bạn, trong thư m�
 - các cài đặt của bạn;
 - đường dẫn của các tệp bạn mở gần đây (hiện trong danh sách gần đây; bạn có thể xóa danh sách này);
 - các chữ ký bạn đã tạo (lưu dạng ảnh để dùng lại; bạn có thể xóa từng chữ ký trong ứng dụng);
+- các trang bạn đã quét mà chưa lưu thành PDF, cùng thứ tự, góc xoay và phần cắt, để ứng dụng có bị tắt đột ngột cũng không mất (trong thư mục `scans`). Chúng bị xóa khi bạn lưu PDF hoặc xóa bản quét;
+- máy quét và cài đặt quét bạn dùng lần cuối, và các máy quét bạn thêm bằng địa chỉ;
 - bản sao các tệp hóa đơn đính kèm từ e-mail mà bạn đã kiểm tra, để có thể hiển thị chúng. Các bản sao này sẽ bị xóa vào lần khởi động ứng dụng tiếp theo.
 
 Gỡ cài đặt ứng dụng sẽ xóa thư mục này.
+
+## Quét giấy
+
+Việc quét chỉ diễn ra giữa máy tính và máy quét của bạn. Khi màn hình quét đang mở, ứng dụng hỏi Windows về các máy quét đã cài và hỏi mạng nội bộ của bạn xem có máy quét nào (một câu hỏi mDNS thông thường mà các thiết bị trong cùng mạng có thể thấy). Sau đó ứng dụng nói chuyện trực tiếp với máy quét bạn chọn, để đọc khả năng của máy, bắt đầu quét và nhận các trang.
+
+Ứng dụng chỉ kết nối tới địa chỉ trong mạng nội bộ của bạn và từ chối địa chỉ internet. Trang quét đi từ máy quét tới máy tính của bạn, không đi đâu khác. Trước khi bạn mở màn hình quét, ứng dụng không tìm máy quét.
 
 ## Kiểm tra VAT trực tuyến (tùy chọn, mặc định tắt)
 

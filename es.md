@@ -5,7 +5,7 @@ PageSafe PDF («PageSafe» dentro de la aplicación) se llamaba Invoice Check ha
 [English](README.md) · [Deutsch](de.md) · **Español** · [Français](fr.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md) · [Português](pt.md) · [Tiếng Việt](vi.md) · [日本語](ja.md)
 
 **Editor:** LongByte Software
-**Última actualización:** 23 de diciembre de 2026
+**Última actualización:** 25 de diciembre de 2026
 **Contacto:** longle.152.work@gmail.com
 
 ## Sus archivos
@@ -20,9 +20,17 @@ Algunos datos se guardan en su ordenador, en la carpeta propia de la aplicación
 - su configuración;
 - las rutas de los últimos archivos que abrió (se muestran como archivos recientes; puede borrar la lista);
 - las firmas que creó (como imágenes, para poder volver a usarlas; puede eliminar cada una en la aplicación);
+- las páginas que escaneó y aún no guardó como PDF, con su orden, giros y recortes, para que un cierre inesperado no las pierda (en la carpeta `scans`). Se eliminan cuando guarda el PDF o elimina el escaneo;
+- el último escáner y los ajustes de escaneo que usó, y los escáneres que añadió por dirección;
 - copias de los archivos adjuntos de facturas de los correos electrónicos que comprobó, para poder mostrarlos. Se eliminan la próxima vez que se inicie la aplicación.
 
 Al desinstalar la aplicación se elimina esta carpeta.
+
+## Escaneo
+
+El escaneo funciona solo entre su ordenador y su escáner. Mientras la vista de escaneo está abierta, la aplicación pregunta a Windows por los escáneres instalados y pregunta a su red local qué escáneres hay (una consulta mDNS estándar que pueden ver los dispositivos de la misma red). Después se comunica directamente con el escáner que usted elige, para leer lo que puede hacer, iniciar el escaneo y recibir las páginas.
+
+La aplicación se conecta solo a direcciones de su red local. Rechaza las direcciones de internet. Las páginas escaneadas van del escáner a su ordenador y a ningún otro sitio. Antes de que abra la vista de escaneo, la aplicación no busca escáneres.
 
 ## Comprobación de IVA en línea (opcional, desactivada por defecto)
 

@@ -5,7 +5,7 @@ PageSafe PDF ("PageSafe" in de app) heette tot en met versie 1.0.1 Invoice Check
 [English](README.md) · [Deutsch](de.md) · [Español](es.md) · [Français](fr.md) · [Italiano](it.md) · **Nederlands** · [Polski](pl.md) · [Português](pt.md) · [Tiếng Việt](vi.md) · [日本語](ja.md)
 
 **Uitgever:** LongByte Software
-**Laatst bijgewerkt:** 23 december 2026
+**Laatst bijgewerkt:** 25 december 2026
 **Contact:** longle.152.work@gmail.com
 
 ## Uw bestanden
@@ -20,9 +20,17 @@ Sommige gegevens worden op uw computer opgeslagen, in de eigen map van de app (`
 - uw instellingen;
 - de paden van de laatst geopende bestanden (getoond als recente bestanden; u kunt de lijst wissen);
 - handtekeningen die u hebt gemaakt (als afbeelding, zodat u ze opnieuw kunt gebruiken; u kunt ze elk in de app verwijderen);
+- pagina's die u hebt gescand en nog niet als pdf hebt opgeslagen, met hun volgorde, draaiing en uitsnede, zodat ze bij een crash niet verloren gaan (in de map `scans`). Ze worden verwijderd zodra u de pdf opslaat of de scan verwijdert;
+- de laatst gebruikte scanner en scaninstellingen, en scanners die u via een adres hebt toegevoegd;
 - kopieën van factuurbijlagen uit e-mails die u hebt gecontroleerd, zodat ze kunnen worden weergegeven. Ze worden verwijderd zodra de app de volgende keer start.
 
 Als u de app verwijdert, wordt deze map ook verwijderd.
+
+## Scannen
+
+Scannen gebeurt alleen tussen uw computer en uw scanner. Zolang de scanweergave open is, vraagt de app aan Windows welke scanners zijn geïnstalleerd en aan uw lokale netwerk welke scanners er zijn (een standaard mDNS-vraag die apparaten in hetzelfde netwerk kunnen zien). Daarna praat de app rechtstreeks met de scanner die u kiest, om te lezen wat die kan, de scan te starten en de pagina's te ontvangen.
+
+De app maakt alleen verbinding met adressen in uw lokale netwerk. Internetadressen worden geweigerd. Gescande pagina's gaan van de scanner naar uw computer en nergens anders heen. Voordat u de scanweergave opent, zoekt de app niet naar scanners.
 
 ## Optionele online btw-controle (standaard uitgeschakeld)
 

@@ -5,7 +5,7 @@ PageSafe PDF (in der App „PageSafe“) hieß bis Version 1.0.1 Invoice Check. 
 [English](README.md) · **Deutsch** · [Español](es.md) · [Français](fr.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md) · [Português](pt.md) · [Tiếng Việt](vi.md) · [日本語](ja.md)
 
 **Herausgeber:** LongByte Software
-**Zuletzt aktualisiert:** 23. Dezember 2026
+**Zuletzt aktualisiert:** 25. Dezember 2026
 **Kontakt:** longle.152.work@gmail.com
 
 ## Ihre Dateien
@@ -20,9 +20,17 @@ Einige Daten werden auf Ihrem Computer im eigenen Ordner der App gespeichert (`%
 - Ihre Einstellungen;
 - die Pfade der zuletzt geöffneten Dateien (als Liste der letzten Dateien angezeigt; Sie können die Liste leeren);
 - Unterschriften, die Sie erstellt haben (als Bilder, damit Sie sie wieder verwenden können; Sie können jede in der App entfernen);
+- Seiten, die Sie gescannt und noch nicht als PDF gespeichert haben, mit Reihenfolge, Drehung und Zuschnitt, damit ein Absturz sie nicht verlieren kann (im Ordner `scans`). Sie werden gelöscht, wenn Sie das PDF speichern oder den Scan löschen;
+- der zuletzt benutzte Scanner mit seinen Einstellungen und Scanner, die Sie per Adresse hinzugefügt haben;
 - Kopien von Rechnungsanhängen aus von Ihnen geprüften E-Mails, damit sie angezeigt werden können. Sie werden beim nächsten Start der App gelöscht.
 
 Wenn Sie die App deinstallieren, wird dieser Ordner entfernt.
+
+## Scannen
+
+Das Scannen läuft nur zwischen Ihrem Computer und Ihrem Scanner. Solange die Scan-Ansicht geöffnet ist, fragt die App Windows nach installierten Scannern und Ihr lokales Netzwerk nach vorhandenen Scannern (eine übliche mDNS-Anfrage, die Geräte im selben Netzwerk sehen können). Danach spricht sie direkt mit dem Scanner, den Sie wählen, um seine Fähigkeiten zu lesen, den Scan zu starten und die Seiten zu empfangen.
+
+Die App verbindet sich nur mit Adressen in Ihrem lokalen Netzwerk. Internetadressen lehnt sie ab. Gescannte Seiten gehen vom Scanner auf Ihren Computer und nirgendwo sonst hin. Bevor Sie die Scan-Ansicht öffnen, sucht die App nicht nach Scannern.
 
 ## Optionale Online-Prüfung der USt-IdNr. (standardmäßig aus)
 

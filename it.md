@@ -5,7 +5,7 @@ PageSafe PDF ("PageSafe" nell'app) si chiamava Invoice Check fino alla versione 
 [English](README.md) · [Deutsch](de.md) · [Español](es.md) · [Français](fr.md) · **Italiano** · [Nederlands](nl.md) · [Polski](pl.md) · [Português](pt.md) · [Tiếng Việt](vi.md) · [日本語](ja.md)
 
 **Editore:** LongByte Software
-**Ultimo aggiornamento:** 23 dicembre 2026
+**Ultimo aggiornamento:** 25 dicembre 2026
 **Contatto:** longle.152.work@gmail.com
 
 ## I Suoi file
@@ -20,9 +20,17 @@ Alcuni dati vengono salvati sul Suo computer, nella cartella propria dell'app (`
 - le Sue impostazioni;
 - i percorsi degli ultimi file aperti (mostrati come file recenti; può svuotare l'elenco);
 - le firme che ha creato (come immagini, per poterle riutilizzare; può rimuoverle una per una nell'app);
+- le pagine che ha scansionato e non ancora salvato come PDF, con ordine, rotazioni e ritagli, così un arresto imprevisto non le fa perdere (nella cartella `scans`). Vengono eliminate quando salva il PDF o elimina la scansione;
+- l'ultimo scanner e le ultime impostazioni di scansione usati, e gli scanner aggiunti tramite indirizzo;
 - le copie degli allegati delle fatture ricevute via e-mail che ha controllato, in modo che possano essere mostrate. Vengono eliminate al successivo avvio dell'app.
 
 La disinstallazione dell'app rimuove questa cartella.
+
+## Scansione
+
+La scansione avviene solo tra il Suo computer e il Suo scanner. Mentre la vista di scansione è aperta, l'app chiede a Windows quali scanner sono installati e chiede alla Sua rete locale quali scanner sono presenti (una normale richiesta mDNS, visibile ai dispositivi della stessa rete). Poi comunica direttamente con lo scanner che sceglie, per leggere le sue funzioni, avviare la scansione e ricevere le pagine.
+
+L'app si collega solo a indirizzi della Sua rete locale. Rifiuta gli indirizzi internet. Le pagine scansionate vanno dallo scanner al Suo computer e da nessun'altra parte. Prima che apra la vista di scansione, l'app non cerca scanner.
 
 ## Controllo IVA online facoltativo (disattivato per impostazione predefinita)
 

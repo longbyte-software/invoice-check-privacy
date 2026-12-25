@@ -5,7 +5,7 @@ O PageSafe PDF ("PageSafe" na aplicação) chamava-se Invoice Check até à vers
 [English](README.md) · [Deutsch](de.md) · [Español](es.md) · [Français](fr.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md) · **Português** · [Tiếng Việt](vi.md) · [日本語](ja.md)
 
 **Editor:** LongByte Software
-**Última atualização:** 23 de dezembro de 2026
+**Última atualização:** 25 de dezembro de 2026
 **Contacto:** longle.152.work@gmail.com
 
 ## Os seus ficheiros
@@ -20,9 +20,17 @@ Alguns dados são guardados no seu computador, na pasta própria da aplicação 
 - as suas definições;
 - os caminhos dos últimos ficheiros abertos (mostrados como ficheiros recentes; pode limpar a lista);
 - as assinaturas que criou (como imagens, para as poder usar de novo; pode remover cada uma na aplicação);
+- as páginas que digitalizou e ainda não guardou como PDF, com a ordem, as rotações e os recortes, para que uma falha não as faça perder (na pasta `scans`). São eliminadas quando guarda o PDF ou elimina a digitalização;
+- o último digitalizador e as últimas definições de digitalização que usou, e os digitalizadores que adicionou por endereço;
 - cópias dos anexos de faturas de e-mails que verificou, para que possam ser apresentados. São eliminadas na próxima vez que a aplicação for iniciada.
 
 Ao desinstalar a aplicação, esta pasta é removida.
+
+## Digitalização
+
+A digitalização funciona apenas entre o seu computador e o seu digitalizador. Enquanto a vista de digitalização está aberta, a aplicação pergunta ao Windows que digitalizadores estão instalados e pergunta à sua rede local que digitalizadores existem (um pedido mDNS normal, que os dispositivos da mesma rede podem ver). Depois comunica diretamente com o digitalizador que escolher, para ler o que ele consegue fazer, iniciar a digitalização e receber as páginas.
+
+A aplicação liga-se apenas a endereços da sua rede local. Recusa endereços da internet. As páginas digitalizadas vão do digitalizador para o seu computador e para mais lado nenhum. Antes de abrir a vista de digitalização, a aplicação não procura digitalizadores.
 
 ## Verificação de IVA em linha (opcional, desativada por predefinição)
 

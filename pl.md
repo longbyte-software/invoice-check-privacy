@@ -5,7 +5,7 @@ PageSafe PDF (w aplikacji „PageSafe”) do wersji 1.0.1 nosił nazwę Invoice 
 [English](README.md) · [Deutsch](de.md) · [Español](es.md) · [Français](fr.md) · [Italiano](it.md) · [Nederlands](nl.md) · **Polski** · [Português](pt.md) · [Tiếng Việt](vi.md) · [日本語](ja.md)
 
 **Wydawca:** LongByte Software
-**Ostatnia aktualizacja:** 23 grudnia 2026
+**Ostatnia aktualizacja:** 25 grudnia 2026
 **Kontakt:** longle.152.work@gmail.com
 
 ## Twoje pliki
@@ -20,9 +20,17 @@ Niektóre dane są zapisywane na Twoim komputerze, we własnym folderze aplikacj
 - Twoje ustawienia;
 - ścieżki ostatnio otwartych plików (widoczne jako ostatnie pliki; listę można wyczyścić);
 - utworzone przez Ciebie podpisy (jako obrazy, aby można było użyć ich ponownie; każdy można usunąć w aplikacji);
+- strony zeskanowane i jeszcze niezapisane jako PDF, wraz z kolejnością, obrotem i przycięciem, aby awaria nie spowodowała ich utraty (w folderze `scans`). Są usuwane po zapisaniu pliku PDF lub usunięciu skanu;
+- ostatnio używany skaner i ustawienia skanowania oraz skanery dodane przez podanie adresu;
 - kopie załączników faktur z sprawdzonych wiadomości e-mail, aby można je było wyświetlić. Są usuwane przy następnym uruchomieniu aplikacji.
 
 Odinstalowanie aplikacji usuwa ten folder.
+
+## Skanowanie
+
+Skanowanie odbywa się wyłącznie między Twoim komputerem a Twoim skanerem. Gdy widok skanowania jest otwarty, aplikacja pyta system Windows o zainstalowane skanery i pyta sieć lokalną, jakie skanery w niej są (standardowe zapytanie mDNS, widoczne dla urządzeń w tej samej sieci). Następnie łączy się bezpośrednio z wybranym przez Ciebie skanerem, aby odczytać jego możliwości, rozpocząć skanowanie i odebrać strony.
+
+Aplikacja łączy się tylko z adresami w Twojej sieci lokalnej. Odrzuca adresy internetowe. Zeskanowane strony trafiają ze skanera na Twój komputer i nigdzie indziej. Zanim otworzysz widok skanowania, aplikacja nie szuka skanerów.
 
 ## Opcjonalne sprawdzanie VAT online (domyślnie wyłączone)
 

@@ -5,7 +5,7 @@ PageSafe PDF ("PageSafe" inside the app) was called Invoice Check up to version 
 **English** · [Deutsch](de.md) · [Español](es.md) · [Français](fr.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md) · [Português](pt.md) · [Tiếng Việt](vi.md) · [日本語](ja.md)
 
 **Publisher:** LongByte Software
-**Last updated:** 23 December 2026
+**Last updated:** 25 December 2026
 **Contact:** longle.152.work@gmail.com
 
 ## Your files
@@ -20,9 +20,17 @@ Some data is saved on your computer, in the app's own folder (`%APPDATA%\com.inv
 - your settings;
 - the paths of the files you opened last (shown as "Recent"; you can clear the list);
 - signatures you made (as pictures, so you can use them again; you can remove each one in the app);
+- pages you scanned and did not save as PDF yet, with their order, turns and crops, so that a crash cannot lose them (in the `scans` folder). They are deleted when you save the PDF or delete the scan;
+- the scanner and scan settings you used last, and scanners you added by address;
 - copies of invoice attachments from e-mails you checked, so they can be shown. They are deleted the next time the app starts.
 
 Uninstalling the app removes this folder.
+
+## Scanning
+
+Scanning works between your computer and your scanner only. While the scan view is open, the app asks Windows for installed scanners and asks your local network which scanners are there (a standard mDNS question that devices in the same network can see). It then talks directly to the scanner you choose, to read what it can do, start the scan and receive the pages.
+
+The app connects only to addresses in your local network. It refuses internet addresses. Scanned pages go from the scanner to your computer and nowhere else. Before you open the scan view, the app does not look for scanners.
 
 ## Optional online VAT check (off by default)
 

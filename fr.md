@@ -5,7 +5,7 @@ PageSafe PDF (« PageSafe » dans l'application) s'appelait Invoice Check jusqu'
 [English](README.md) · [Deutsch](de.md) · [Español](es.md) · **Français** · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md) · [Português](pt.md) · [Tiếng Việt](vi.md) · [日本語](ja.md)
 
 **Éditeur :** LongByte Software
-**Dernière mise à jour :** 23 décembre 2026
+**Dernière mise à jour :** 25 décembre 2026
 **Contact :** longle.152.work@gmail.com
 
 ## Vos fichiers
@@ -20,9 +20,17 @@ Certaines données sont enregistrées sur votre ordinateur, dans le dossier prop
 - vos paramètres ;
 - les chemins des derniers fichiers ouverts (affichés comme fichiers récents ; vous pouvez vider la liste) ;
 - les signatures que vous avez créées (sous forme d'images, pour pouvoir les réutiliser ; vous pouvez supprimer chacune d'elles dans l'application) ;
+- les pages que vous avez numérisées et pas encore enregistrées en PDF, avec leur ordre, leurs rotations et leurs recadrages, afin qu'un plantage ne les fasse pas perdre (dans le dossier `scans`). Elles sont supprimées lorsque vous enregistrez le PDF ou supprimez la numérisation ;
+- le dernier scanner et les derniers réglages de numérisation utilisés, et les scanners que vous avez ajoutés par adresse ;
 - des copies des pièces jointes de factures issues des e-mails que vous avez vérifiés, afin de pouvoir les afficher. Elles sont supprimées au prochain démarrage de l'application.
 
 La désinstallation de l'application supprime ce dossier.
+
+## Numérisation
+
+La numérisation se passe uniquement entre votre ordinateur et votre scanner. Tant que la vue de numérisation est ouverte, l'application demande à Windows quels scanners sont installés et demande à votre réseau local quels scanners s'y trouvent (une requête mDNS standard, visible par les appareils du même réseau). Elle communique ensuite directement avec le scanner que vous choisissez, pour lire ses possibilités, lancer la numérisation et recevoir les pages.
+
+L'application se connecte uniquement à des adresses de votre réseau local. Elle refuse les adresses internet. Les pages numérisées vont du scanner à votre ordinateur et nulle part ailleurs. Avant que vous n'ouvriez la vue de numérisation, l'application ne cherche pas de scanners.
 
 ## Vérification de TVA en ligne (facultative, désactivée par défaut)
 
