@@ -5,26 +5,39 @@ PageSafe PDF ("PageSafe" in de app) heette tot en met versie 1.0.1 Invoice Check
 [English](README.md) · [Deutsch](de.md) · [Español](es.md) · [Français](fr.md) · [Italiano](it.md) · **Nederlands** · [Polski](pl.md) · [Português](pt.md) · [Tiếng Việt](vi.md) · [日本語](ja.md)
 
 **Uitgever:** LongByte Software
-**Laatst bijgewerkt:** 25 december 2026
+**Laatst bijgewerkt:** 26 december 2026
 **Contact:** longle.152.work@gmail.com
 
 ## Uw bestanden
 
-PageSafe opent en wijzigt uw pdf's, afbeeldingen en facturen op uw eigen computer. Bestanden, paginatekst, wachtwoorden, bestandsnamen, mapnamen, namen van leveranciers, bedragen, bankgegevens en btw-nummers worden nooit ergens naartoe verzonden.
+PageSafe opent en wijzigt uw pdf's, afbeeldingen en facturen op uw eigen computer. Bestanden, paginatekst, wachtwoorden, bestandsnamen, mapnamen, namen van leveranciers, bedragen, bankgegevens en belastingnummers worden nooit ergens naartoe verzonden. De enige uitzondering zijn de belastingnummers in de twee onlinecontroles hieronder, als u die inschakelt.
 
-Sommige gegevens worden op uw computer opgeslagen, in de eigen map van de app (`%APPDATA%\com.invoicecheck.app`):
+Sommige gegevens worden op uw computer opgeslagen, in de eigen mappen van de app (`com.invoicecheck.app` in `%APPDATA%` en `%LOCALAPPDATA%`):
 
-- bankgegevens die u per leverancier als vertrouwd hebt aangemerkt;
-- factuurnummers en totaalbedragen die u hebt gecontroleerd, om dubbele facturen te vinden;
-- hoeveel bestanden u deze maand hebt gecontroleerd (Gratis abonnement);
-- uw instellingen;
+- bankgegevens die u per leverancier als vertrouwd hebt aangemerkt, en de e-maildomeinen waar de vertrouwde facturen van de leverancier vandaan kwamen;
+- namen van leveranciers, factuurnummers, datums en totaalbedragen die u hebt gecontroleerd, om dubbele facturen te vinden;
+- uw notities over telefoongesprekken met leveranciers: datum, telefoonnummer, persoon, resultaat en notitie;
+- hoeveel bestanden u deze maand hebt gecontroleerd (Gratis abonnement), met een korte code voor elk bestand in plaats van de naam;
+- uw instellingen, met de naam die u voor rapporten hebt ingevuld, als u dat hebt gedaan;
+- op hoeveel dagen de app nuttig was en wanneer de app voor het laatst om een beoordeling vroeg;
 - de paden van de laatst geopende bestanden (getoond als recente bestanden; u kunt de lijst wissen);
 - handtekeningen die u hebt gemaakt (als afbeelding, zodat u ze opnieuw kunt gebruiken; u kunt ze elk in de app verwijderen);
 - pagina's die u hebt gescand en nog niet als pdf hebt opgeslagen, met hun volgorde, draaiing en uitsnede, zodat ze bij een crash niet verloren gaan (in de map `scans`). Ze worden verwijderd zodra u de pdf opslaat of de scan verwijdert;
 - de laatst gebruikte scanner en scaninstellingen, en scanners die u via een adres hebt toegevoegd;
-- kopieën van factuurbijlagen uit e-mails die u hebt gecontroleerd, zodat ze kunnen worden weergegeven. Ze worden verwijderd zodra de app de volgende keer start.
+- kopieën van factuurbijlagen uit e-mails die u hebt gecontroleerd, zodat ze kunnen worden weergegeven. Ze worden verwijderd zodra de app de volgende keer start;
+- een foutenlogboek (zie hieronder).
 
-Als u de app verwijdert, wordt deze map ook verwijderd.
+Als u de app verwijdert, worden deze mappen ook verwijderd. Bestanden die u zelf hebt opgeslagen, een gedeelde map en het pictogram op uw bureaublad blijven staan totdat u ze verwijdert.
+
+## Foutenlogboek
+
+Als er iets misgaat, schrijft de app een regel in een klein bestand op uw computer (`crash.log`): de tijd, de appversie, de plaats in het programma en de foutmelding. Bestandspaden, tekst tussen dubbele aanhalingstekens en e-mailadressen worden verwijderd uit meldingen van de schermen van de app. De app verzendt dit bestand nooit. "Logboek kopiëren" ("Copy error log") in Instellingen kopieert de laatste regels, met uw Windows-versie, zodat u ze in een bericht aan ons kunt plakken als u dat wilt.
+
+## Bureaubladpictogram en klembord
+
+Bij de eerste start zet de app uit de Microsoft Store eenmalig het pictogram van de app op uw bureaublad. U kunt het verwijderen of uitschakelen in Instellingen.
+
+De app kopieert alleen tekst naar het klembord als u ervoor kiest iets te kopiëren. De app leest het klembord niet uit zichzelf. De app gebruikt de microfoon en de camera niet.
 
 ## Scannen
 
@@ -52,11 +65,15 @@ De opdrachtregel werkt zoals de app: hij leest bestanden op uw computer en toont
 
 Als u in Instellingen een gedeelde map kiest, worden vertrouwde bankgegevens, de factuurgeschiedenis en notities over terugbelafspraken in die map opgeslagen in plaats van alleen op deze computer. Iedereen die die map kan openen, kan ze lezen. De app uploadt de map nergens naartoe; uw synchronisatiedienst (bijvoorbeeld OneDrive) doet dat wel, onder zijn eigen voorwaarden.
 
+## Bewaakte map (optioneel, Pro)
+
+Als u in Instellingen een map kiest om te bewaken, zoekt de app daar naar nieuwe facturen zolang de app open is en controleert ze op uw computer.
+
 ## Anonieme gebruiksgegevens (optioneel, standaard uitgeschakeld)
 
 De app vraagt toestemming voordat er iets wordt verzonden. Als u akkoord gaat, verzendt de app anonieme gebeurtenissen, zoals "een controle is voltooid", "een controle is mislukt", "het voorbeeld kon niet worden geopend", "een pdf is geopend" (met het aantal pagina's), "een hulpmiddel is gebruikt" (met de naam van het hulpmiddel) of "de app is vastgelopen in bestand X, regel Y". Ze helpen ons problemen te vinden en op te lossen.
 
-Elke gebeurtenis kan het volgende bevatten: de naam van de gebeurtenis, de appversie, de taalinstelling van Windows, een willekeurig sessienummer dat verandert telkens wanneer de app start, en korte codes zoals de kleur van het resultaat, het bestandstype (bijvoorbeeld `pdf`) of een foutcode.
+Elke gebeurtenis kan het volgende bevatten: de naam van de gebeurtenis, de appversie, de taalinstelling van Windows, een willekeurig sessienummer dat verandert telkens wanneer de app start, en korte codes of getallen zoals de kleur van het resultaat, het bestandstype (bijvoorbeeld `pdf`), het aantal bestanden, of u Pro hebt, of een foutcode.
 
 Gebeurtenissen bevatten nooit de inhoud van bestanden, bestandsnamen, paden, namen, bedragen, bank- of belastingnummers. De app verwijdert elke waarde die niet op een korte code lijkt voordat er iets wordt verzonden.
 
@@ -70,7 +87,7 @@ Updates komen van de Microsoft Store. De app kan de Store vragen of er een updat
 
 ## Aankopen
 
-Aankopen verlopen via de Microsoft Store. Wij zien uw betaalgegevens niet.
+Aankopen verlopen via de Microsoft Store. De app vraagt de Store of u Pro hebt en hoeveel extra controles u nog over hebt. Wij zien uw betaalgegevens niet.
 
 ## Feedback
 
@@ -78,7 +95,7 @@ De knop "Feedback" ("Feedback") opent uw eigen e-mailapp, met uw bericht, uw ste
 
 Als anonieme gebruiksgegevens zijn ingeschakeld, registreert de app ook dat er feedback is gegeven, uitsluitend met de sterrenscore en het onderwerp (bijvoorbeeld "idee"), nooit uw bericht.
 
-Beoordelingen en recensies verlopen via de Microsoft Store, onder de voorwaarden van Microsoft.
+De app kan u om een beoordeling vragen, hoogstens twee keer. Beoordelingen en recensies verlopen via de Microsoft Store, onder de voorwaarden van Microsoft. Als anonieme gebruiksgegevens zijn ingeschakeld, registreert de app alleen of het beoordelingsvenster van de Store is gebruikt of gesloten, nooit uw beoordeling.
 
 ## Kinderen
 
@@ -86,7 +103,7 @@ PageSafe is niet bedoeld voor kinderen. Wij verzamelen niet bewust gegevens van 
 
 ## Wijzigingen
 
-Als dit beleid wordt gewijzigd, wordt de nieuwe versie op dit adres geplaatst met een nieuwe datum.
+Als dit beleid wordt gewijzigd, wordt de nieuwe versie op https://github.com/longbyte-software/invoice-check-privacy geplaatst met een nieuwe datum. De kopie in de app verandert met de volgende update.
 
 ## Contact
 

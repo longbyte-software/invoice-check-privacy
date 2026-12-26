@@ -5,26 +5,39 @@ PageSafe PDF (trong ứng dụng gọi là "PageSafe") có tên là Invoice Chec
 [English](README.md) · [Deutsch](de.md) · [Español](es.md) · [Français](fr.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md) · [Português](pt.md) · **Tiếng Việt** · [日本語](ja.md)
 
 **Nhà phát hành:** LongByte Software
-**Cập nhật lần cuối:** 25 tháng 12 năm 2026
+**Cập nhật lần cuối:** 26 tháng 12 năm 2026
 **Liên hệ:** longle.152.work@gmail.com
 
 ## Tệp của bạn
 
-PageSafe mở và chỉnh sửa PDF, ảnh và hóa đơn ngay trên máy tính của bạn. Tệp, nội dung trang, mật khẩu, tên tệp, tên thư mục, tên nhà cung cấp, số tiền, thông tin ngân hàng và mã số VAT không bao giờ được gửi đi đâu cả.
+PageSafe mở và chỉnh sửa PDF, ảnh và hóa đơn ngay trên máy tính của bạn. Tệp, nội dung trang, mật khẩu, tên tệp, tên thư mục, tên nhà cung cấp, số tiền, thông tin ngân hàng và mã số thuế không bao giờ được gửi đi đâu cả. Ngoại lệ duy nhất là mã số thuế trong hai mục kiểm tra trực tuyến bên dưới, nếu bạn bật chúng.
 
-Một số dữ liệu được lưu trên máy tính của bạn, trong thư mục riêng của ứng dụng (`%APPDATA%\com.invoicecheck.app`):
+Một số dữ liệu được lưu trên máy tính của bạn, trong các thư mục riêng của ứng dụng (`com.invoicecheck.app` trong `%APPDATA%` và `%LOCALAPPDATA%`):
 
-- thông tin ngân hàng mà bạn đã chọn tin cậy, theo từng nhà cung cấp;
-- số hóa đơn và tổng tiền mà bạn đã kiểm tra, để phát hiện hóa đơn trùng lặp;
-- số tệp bạn đã kiểm tra trong tháng này (gói Free);
-- các cài đặt của bạn;
+- thông tin ngân hàng mà bạn đã chọn tin cậy, theo từng nhà cung cấp, và các tên miền e-mail đã gửi những hóa đơn tin cậy của nhà cung cấp đó;
+- tên nhà cung cấp, số hóa đơn, ngày và tổng tiền mà bạn đã kiểm tra, để phát hiện hóa đơn trùng lặp;
+- ghi chú của bạn về các cuộc gọi cho nhà cung cấp: ngày, số điện thoại, người liên hệ, kết quả và ghi chú;
+- số tệp bạn đã kiểm tra trong tháng này (gói Free), kèm một mã ngắn cho mỗi tệp thay cho tên tệp;
+- các cài đặt của bạn, kèm tên bạn đã nhập cho báo cáo, nếu có;
+- số ngày ứng dụng có ích cho bạn và lần gần nhất ứng dụng xin đánh giá;
 - đường dẫn của các tệp bạn mở gần đây (hiện trong danh sách gần đây; bạn có thể xóa danh sách này);
 - các chữ ký bạn đã tạo (lưu dạng ảnh để dùng lại; bạn có thể xóa từng chữ ký trong ứng dụng);
 - các trang bạn đã quét mà chưa lưu thành PDF, cùng thứ tự, góc xoay và phần cắt, để ứng dụng có bị tắt đột ngột cũng không mất (trong thư mục `scans`). Chúng bị xóa khi bạn lưu PDF hoặc xóa bản quét;
 - máy quét và cài đặt quét bạn dùng lần cuối, và các máy quét bạn thêm bằng địa chỉ;
-- bản sao các tệp hóa đơn đính kèm từ e-mail mà bạn đã kiểm tra, để có thể hiển thị chúng. Các bản sao này sẽ bị xóa vào lần khởi động ứng dụng tiếp theo.
+- bản sao các tệp hóa đơn đính kèm từ e-mail mà bạn đã kiểm tra, để có thể hiển thị chúng. Các bản sao này sẽ bị xóa vào lần khởi động ứng dụng tiếp theo;
+- nhật ký lỗi (xem bên dưới).
 
-Gỡ cài đặt ứng dụng sẽ xóa thư mục này.
+Gỡ cài đặt ứng dụng sẽ xóa các thư mục này. Các tệp bạn tự lưu, thư mục dùng chung và biểu tượng trên màn hình desktop vẫn còn cho đến khi bạn xóa chúng.
+
+## Nhật ký lỗi
+
+Khi có sự cố, ứng dụng ghi một dòng vào một tệp nhỏ trên máy tính của bạn (`crash.log`): thời gian, phiên bản ứng dụng, vị trí trong chương trình và thông báo lỗi. Đường dẫn tệp, chữ trong dấu ngoặc kép và địa chỉ e-mail được loại bỏ khỏi các thông báo từ giao diện của ứng dụng. Ứng dụng không bao giờ gửi tệp này. Nút "Chép nhật ký lỗi (Copy error log)" trong phần Cài đặt chép các dòng cuối cùng, kèm phiên bản Windows của bạn, để bạn có thể dán vào tin nhắn gửi cho chúng tôi nếu muốn.
+
+## Biểu tượng trên desktop và bộ nhớ tạm
+
+Trong lần khởi động đầu tiên, ứng dụng từ Microsoft Store đặt biểu tượng của mình lên màn hình desktop của bạn một lần. Bạn có thể xóa biểu tượng hoặc tắt nó trong phần Cài đặt.
+
+Ứng dụng chỉ chép chữ vào bộ nhớ tạm khi bạn chọn sao chép. Ứng dụng không tự đọc bộ nhớ tạm. Ứng dụng không dùng micrô hay camera.
 
 ## Quét giấy
 
@@ -52,11 +65,15 @@ Dòng lệnh hoạt động giống như ứng dụng: nó đọc các tệp tr�
 
 Nếu bạn chọn một thư mục dùng chung trong phần Cài đặt, thông tin ngân hàng tin cậy, lịch sử hóa đơn và ghi chú gọi lại sẽ được lưu trong thư mục đó thay vì chỉ trên máy tính này. Bất kỳ ai mở được thư mục đó đều có thể đọc chúng. Ứng dụng không tải thư mục lên bất kỳ nơi nào; dịch vụ đồng bộ của bạn (ví dụ OneDrive) sẽ làm việc đó, theo điều khoản riêng của dịch vụ này.
 
+## Thư mục theo dõi (tùy chọn, Pro)
+
+Nếu bạn chọn một thư mục để theo dõi trong phần Cài đặt, ứng dụng sẽ tìm hóa đơn mới ở đó trong khi đang mở và kiểm tra chúng trên máy tính của bạn.
+
 ## Dữ liệu sử dụng ẩn danh (tùy chọn, mặc định tắt)
 
 Ứng dụng sẽ hỏi trước khi gửi bất cứ điều gì. Nếu bạn đồng ý, ứng dụng sẽ gửi các sự kiện ẩn danh, chẳng hạn như "một lần kiểm tra đã hoàn tất", "một lần kiểm tra đã thất bại", "không thể mở bản xem trước", "một PDF đã được mở" (kèm số trang), "một công cụ đã được dùng" (kèm tên công cụ) hoặc "ứng dụng bị lỗi ở tệp X, dòng Y". Những sự kiện này giúp chúng tôi tìm và sửa lỗi.
 
-Mỗi sự kiện có thể gồm: tên sự kiện, phiên bản ứng dụng, cài đặt ngôn ngữ của Windows, một số phiên ngẫu nhiên thay đổi mỗi lần ứng dụng khởi động, và các mã ngắn như màu kết quả, loại tệp (ví dụ `pdf`) hoặc mã lỗi.
+Mỗi sự kiện có thể gồm: tên sự kiện, phiên bản ứng dụng, cài đặt ngôn ngữ của Windows, một số phiên ngẫu nhiên thay đổi mỗi lần ứng dụng khởi động, và các mã ngắn hoặc con số như màu kết quả, loại tệp (ví dụ `pdf`), số lượng tệp, bạn có Pro hay không, hoặc mã lỗi.
 
 Các sự kiện không bao giờ chứa nội dung tệp, tên tệp, đường dẫn, tên, số tiền, số ngân hàng hoặc số thuế. Ứng dụng loại bỏ mọi giá trị không giống một mã ngắn trước khi gửi.
 
@@ -70,7 +87,7 @@ Các bản cập nhật đến từ Microsoft Store. Ứng dụng có thể hỏ
 
 ## Mua hàng
 
-Việc mua hàng được thực hiện qua Microsoft Store. Chúng tôi không nhìn thấy thông tin thanh toán của bạn.
+Việc mua hàng được thực hiện qua Microsoft Store. Ứng dụng hỏi Store xem bạn có Pro hay không và bạn còn bao nhiêu lượt kiểm tra thêm. Chúng tôi không nhìn thấy thông tin thanh toán của bạn.
 
 ## Phản hồi
 
@@ -78,7 +95,7 @@ Nút "Phản hồi (Feedback)" mở ứng dụng e-mail của chính bạn, vớ
 
 Nếu dữ liệu sử dụng ẩn danh đang bật, ứng dụng cũng ghi nhận rằng phản hồi đã được gửi, chỉ kèm số sao và chủ đề (ví dụ "ý tưởng"), tuyệt đối không kèm tin nhắn của bạn.
 
-Xếp hạng và đánh giá được thực hiện qua Microsoft Store, theo điều khoản của Microsoft.
+Ứng dụng có thể xin bạn đánh giá, nhiều nhất là hai lần. Xếp hạng và đánh giá được thực hiện qua Microsoft Store, theo điều khoản của Microsoft. Nếu dữ liệu sử dụng ẩn danh đang bật, ứng dụng chỉ ghi nhận hộp đánh giá của Store đã được dùng hay bị đóng, không bao giờ ghi nhận đánh giá của bạn.
 
 ## Trẻ em
 
@@ -86,7 +103,7 @@ PageSafe không được tạo ra dành cho trẻ em. Chúng tôi không cố ý
 
 ## Thay đổi
 
-Nếu chính sách này thay đổi, phiên bản mới sẽ được đăng tại địa chỉ này cùng với ngày mới.
+Nếu chính sách này thay đổi, phiên bản mới sẽ được đăng tại https://github.com/longbyte-software/invoice-check-privacy cùng với ngày mới. Bản sao trong ứng dụng sẽ thay đổi ở lần cập nhật tiếp theo.
 
 ## Liên hệ
 

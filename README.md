@@ -5,26 +5,39 @@ PageSafe PDF ("PageSafe" inside the app) was called Invoice Check up to version 
 **English** · [Deutsch](de.md) · [Español](es.md) · [Français](fr.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md) · [Português](pt.md) · [Tiếng Việt](vi.md) · [日本語](ja.md)
 
 **Publisher:** LongByte Software
-**Last updated:** 25 December 2026
+**Last updated:** 26 December 2026
 **Contact:** longle.152.work@gmail.com
 
 ## Your files
 
-PageSafe opens and changes your PDFs, pictures and invoices on your computer. Files, page text, passwords, file names, folder names, supplier names, amounts, bank details and VAT numbers are never sent anywhere.
+PageSafe opens and changes your PDFs, pictures and invoices on your computer. Files, page text, passwords, file names, folder names, supplier names, amounts, bank details and tax numbers are never sent anywhere. The only exception is the tax numbers in the two online checks below, if you turn them on.
 
-Some data is saved on your computer, in the app's own folder (`%APPDATA%\com.invoicecheck.app`):
+Some data is saved on your computer, in the app's own folders (`com.invoicecheck.app` in `%APPDATA%` and `%LOCALAPPDATA%`):
 
-- bank details you chose to trust, per supplier;
-- invoice numbers and totals you checked, to find duplicates;
-- how many files you checked this month (Free plan);
-- your settings;
+- bank details you chose to trust, per supplier, and the e-mail domains the supplier's trusted invoices came from;
+- supplier names, invoice numbers, dates and totals you checked, to find duplicates;
+- your notes about calls to suppliers: date, phone number, person, result and note;
+- how many files you checked this month (Free plan), with a short code for each file instead of its name;
+- your settings, with the name you typed for reports, if any;
+- on how many days the app was useful and when it last asked for a rating;
 - the paths of the files you opened last (shown as "Recent"; you can clear the list);
 - signatures you made (as pictures, so you can use them again; you can remove each one in the app);
 - pages you scanned and did not save as PDF yet, with their order, turns and crops, so that a crash cannot lose them (in the `scans` folder). They are deleted when you save the PDF or delete the scan;
 - the scanner and scan settings you used last, and scanners you added by address;
-- copies of invoice attachments from e-mails you checked, so they can be shown. They are deleted the next time the app starts.
+- copies of invoice attachments from e-mails you checked, so they can be shown. They are deleted the next time the app starts;
+- an error log (see below).
 
-Uninstalling the app removes this folder.
+Uninstalling the app removes these folders. Files you saved yourself, a shared folder and the icon on your desktop stay until you delete them.
+
+## Error log
+
+When something goes wrong, the app writes a line to a small file on your computer (`crash.log`): the time, the app version, the place in the program and the error message. File paths, text in double quotes and e-mail addresses are removed from messages of the app's pages. The app never sends this file. "Copy error log" in Settings copies the last lines, with your Windows version, so that you can paste them into a message to us if you want.
+
+## Desktop icon and clipboard
+
+At its first start, the app from the Microsoft Store puts its icon on your desktop once. You can delete it or switch it off in Settings.
+
+The app copies text to the clipboard only when you choose to copy something. It does not read the clipboard by itself. It does not use the microphone or the camera.
 
 ## Scanning
 
@@ -52,11 +65,15 @@ The command line works like the app: it reads files on your computer and prints 
 
 If you choose a shared folder in Settings, trusted bank details, invoice history and call-back notes are stored in that folder instead of on this computer only. Whoever can open that folder can read them. The app does not upload the folder anywhere; your sync service (for example OneDrive) does, under its own terms.
 
+## Watched folder (optional, Pro)
+
+If you choose a folder to watch in Settings, the app looks there for new invoices while it is open and checks them on your computer.
+
 ## Anonymous usage data (optional, off by default)
 
 The app asks before it sends anything. If you agree, it sends anonymous events such as "a check finished", "a check failed", "the preview could not open", "a PDF was opened" (with the number of pages), "a tool was used" (with the name of the tool) or "the app crashed in file X, line Y". They help us find problems and fix them.
 
-Each event can include: the event name, the app version, the Windows language setting, a random session number that changes every time the app starts, and short codes such as the result colour, the file type (for example `pdf`) or an error code.
+Each event can include: the event name, the app version, the Windows language setting, a random session number that changes every time the app starts, and short codes or numbers such as the result colour, the file type (for example `pdf`), the number of files, whether you have Pro, or an error code.
 
 Events never include file contents, file names, paths, names, amounts, bank or tax numbers. The app removes any value that does not look like a short code before sending.
 
@@ -70,7 +87,7 @@ Updates come from the Microsoft Store. The app may ask the Store whether an upda
 
 ## Purchases
 
-Purchases go through the Microsoft Store. We do not see your payment details.
+Purchases go through the Microsoft Store. The app asks the Store whether you own Pro and how many extra checks you have left. We do not see your payment details.
 
 ## Feedback
 
@@ -78,7 +95,7 @@ The "Feedback" button opens your own e-mail app with your message, your star sco
 
 If anonymous usage data is on, the app also records that feedback was given, with only the star score and the topic (for example "idea"), never your message.
 
-Ratings and reviews go through the Microsoft Store, under Microsoft's terms.
+The app may ask you for a rating, twice at most. Ratings and reviews go through the Microsoft Store, under Microsoft's terms. If anonymous usage data is on, the app records only whether the Store's rating box was used or closed, never your rating.
 
 ## Children
 
@@ -86,7 +103,7 @@ PageSafe is not made for children. We do not knowingly collect data from childre
 
 ## Changes
 
-If this policy changes, the new version will be posted at this address with a new date.
+If this policy changes, the new version will be posted at https://github.com/longbyte-software/invoice-check-privacy with a new date. The copy inside the app changes with the next update.
 
 ## Contact
 

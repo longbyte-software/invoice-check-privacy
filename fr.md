@@ -5,26 +5,39 @@ PageSafe PDF (« PageSafe » dans l'application) s'appelait Invoice Check jusqu'
 [English](README.md) · [Deutsch](de.md) · [Español](es.md) · **Français** · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md) · [Português](pt.md) · [Tiếng Việt](vi.md) · [日本語](ja.md)
 
 **Éditeur :** LongByte Software
-**Dernière mise à jour :** 25 décembre 2026
+**Dernière mise à jour :** 26 décembre 2026
 **Contact :** longle.152.work@gmail.com
 
 ## Vos fichiers
 
-PageSafe ouvre et modifie vos PDF, images et factures sur votre ordinateur. Les fichiers, le texte des pages, les mots de passe, les noms de fichiers, les noms de dossiers, les noms de fournisseurs, les montants, les coordonnées bancaires et les numéros de TVA ne sont jamais envoyés nulle part.
+PageSafe ouvre et modifie vos PDF, images et factures sur votre ordinateur. Les fichiers, le texte des pages, les mots de passe, les noms de fichiers, les noms de dossiers, les noms de fournisseurs, les montants, les coordonnées bancaires et les numéros fiscaux ne sont jamais envoyés nulle part. La seule exception concerne les numéros fiscaux dans les deux vérifications en ligne décrites ci-dessous, si vous les activez.
 
-Certaines données sont enregistrées sur votre ordinateur, dans le dossier propre à l'application (`%APPDATA%\com.invoicecheck.app`) :
+Certaines données sont enregistrées sur votre ordinateur, dans les dossiers propres à l'application (`com.invoicecheck.app` dans `%APPDATA%` et `%LOCALAPPDATA%`) :
 
-- les coordonnées bancaires que vous avez choisi de considérer comme fiables, par fournisseur ;
-- les numéros et les totaux des factures que vous avez vérifiées, afin de repérer les doublons ;
-- le nombre de fichiers que vous avez vérifiés ce mois-ci (formule Gratuite) ;
-- vos paramètres ;
+- les coordonnées bancaires que vous avez choisi de considérer comme fiables, par fournisseur, et les domaines e-mail d'où provenaient les factures fiables du fournisseur ;
+- les noms des fournisseurs ainsi que les numéros, les dates et les totaux des factures que vous avez vérifiées, afin de repérer les doublons ;
+- vos notes sur les appels aux fournisseurs : date, numéro de téléphone, personne, résultat et note ;
+- le nombre de fichiers que vous avez vérifiés ce mois-ci (formule Gratuite), avec un court code pour chaque fichier à la place de son nom ;
+- vos paramètres, avec le nom que vous avez saisi pour les rapports, le cas échéant ;
+- le nombre de jours où l'application a été utile et la date à laquelle elle a demandé une évaluation pour la dernière fois ;
 - les chemins des derniers fichiers ouverts (affichés comme fichiers récents ; vous pouvez vider la liste) ;
 - les signatures que vous avez créées (sous forme d'images, pour pouvoir les réutiliser ; vous pouvez supprimer chacune d'elles dans l'application) ;
 - les pages que vous avez numérisées et pas encore enregistrées en PDF, avec leur ordre, leurs rotations et leurs recadrages, afin qu'un plantage ne les fasse pas perdre (dans le dossier `scans`). Elles sont supprimées lorsque vous enregistrez le PDF ou supprimez la numérisation ;
 - le dernier scanner et les derniers réglages de numérisation utilisés, et les scanners que vous avez ajoutés par adresse ;
-- des copies des pièces jointes de factures issues des e-mails que vous avez vérifiés, afin de pouvoir les afficher. Elles sont supprimées au prochain démarrage de l'application.
+- des copies des pièces jointes de factures issues des e-mails que vous avez vérifiés, afin de pouvoir les afficher. Elles sont supprimées au prochain démarrage de l'application ;
+- un journal d'erreurs (voir ci-dessous).
 
-La désinstallation de l'application supprime ce dossier.
+La désinstallation de l'application supprime ces dossiers. Les fichiers que vous avez enregistrés vous-même, un dossier partagé et l'icône sur votre bureau restent jusqu'à ce que vous les supprimiez.
+
+## Journal d'erreurs
+
+En cas de problème, l'application écrit une ligne dans un petit fichier sur votre ordinateur (`crash.log`) : l'heure, la version de l'application, l'endroit dans le programme et le message d'erreur. Les chemins de fichiers, le texte entre guillemets doubles et les adresses e-mail sont retirés des messages de l'interface de l'application. L'application n'envoie jamais ce fichier. « Copier le journal » (« Copy error log ») dans les Paramètres copie les dernières lignes, avec votre version de Windows, pour que vous puissiez les coller dans un message à notre intention si vous le souhaitez.
+
+## Icône du bureau et presse-papiers
+
+À son premier démarrage, l'application du Microsoft Store place une seule fois son icône sur votre bureau. Vous pouvez la supprimer ou la désactiver dans les Paramètres.
+
+L'application copie du texte dans le presse-papiers uniquement lorsque vous choisissez de copier quelque chose. Elle ne lit pas le presse-papiers d'elle-même. Elle n'utilise ni le microphone ni la caméra.
 
 ## Numérisation
 
@@ -52,11 +65,15 @@ La ligne de commande fonctionne comme l'application : elle lit des fichiers sur 
 
 Si vous choisissez un dossier partagé dans les Paramètres, les coordonnées bancaires fiables, l'historique des factures et les notes de rappel sont enregistrés dans ce dossier, et non plus seulement sur cet ordinateur. Toute personne pouvant ouvrir ce dossier peut les lire. L'application ne transfère le dossier nulle part ; c'est votre service de synchronisation (par exemple OneDrive) qui le fait, selon ses propres conditions.
 
+## Dossier surveillé (facultatif, Pro)
+
+Si vous choisissez un dossier à surveiller dans les Paramètres, l'application y cherche de nouvelles factures tant qu'elle est ouverte et les vérifie sur votre ordinateur.
+
 ## Données d'utilisation anonymes (facultatives, désactivées par défaut)
 
 L'application vous demande votre accord avant d'envoyer quoi que ce soit. Si vous acceptez, elle envoie des événements anonymes tels que « une vérification est terminée », « une vérification a échoué », « l'aperçu n'a pas pu s'ouvrir », « un PDF a été ouvert » (avec le nombre de pages), « un outil a été utilisé » (avec le nom de l'outil) ou « l'application a planté dans le fichier X, ligne Y ». Ils nous aident à trouver et à corriger les problèmes.
 
-Chaque événement peut contenir : le nom de l'événement, la version de l'application, le paramètre de langue de Windows, un numéro de session aléatoire qui change à chaque démarrage de l'application, et de courts codes tels que la couleur du résultat, le type de fichier (par exemple `pdf`) ou un code d'erreur.
+Chaque événement peut contenir : le nom de l'événement, la version de l'application, le paramètre de langue de Windows, un numéro de session aléatoire qui change à chaque démarrage de l'application, et de courts codes ou des nombres tels que la couleur du résultat, le type de fichier (par exemple `pdf`), le nombre de fichiers, le fait que vous ayez Pro ou non, ou un code d'erreur.
 
 Les événements ne contiennent jamais de contenu de fichier, de nom de fichier, de chemin, de nom, de montant, ni de numéro bancaire ou fiscal. L'application supprime toute valeur qui ne ressemble pas à un court code avant l'envoi.
 
@@ -70,7 +87,7 @@ Les mises à jour proviennent du Microsoft Store. L'application peut demander au
 
 ## Achats
 
-Les achats passent par le Microsoft Store. Nous ne voyons pas vos informations de paiement.
+Les achats passent par le Microsoft Store. L'application demande au Store si vous possédez Pro et combien de vérifications supplémentaires il vous reste. Nous ne voyons pas vos informations de paiement.
 
 ## Commentaires
 
@@ -78,7 +95,7 @@ Le bouton « Commentaires » (« Feedback ») ouvre votre propre application de 
 
 Si les données d'utilisation anonymes sont activées, l'application enregistre aussi qu'un commentaire a été donné, avec uniquement la note en étoiles et le sujet (par exemple « idée »), jamais votre message.
 
-Les évaluations et les avis passent par le Microsoft Store, selon les conditions de Microsoft.
+L'application peut vous demander une évaluation, deux fois au maximum. Les évaluations et les avis passent par le Microsoft Store, selon les conditions de Microsoft. Si les données d'utilisation anonymes sont activées, l'application enregistre uniquement si la fenêtre d'évaluation du Store a été utilisée ou fermée, jamais votre évaluation.
 
 ## Enfants
 
@@ -86,7 +103,7 @@ PageSafe n'est pas conçu pour les enfants. Nous ne collectons pas sciemment de 
 
 ## Modifications
 
-Si cette politique change, la nouvelle version sera publiée à cette adresse avec une nouvelle date.
+Si cette politique change, la nouvelle version sera publiée à l'adresse https://github.com/longbyte-software/invoice-check-privacy avec une nouvelle date. La copie dans l'application change avec la mise à jour suivante.
 
 ## Contact
 
